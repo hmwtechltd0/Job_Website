@@ -1,0 +1,33 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build
+dist/
+build/
+/.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+coverage/
+.parcel-cache/
+
+# Docker
+docker-compose.override.yml

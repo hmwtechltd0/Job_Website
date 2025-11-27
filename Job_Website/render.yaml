@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: job-platform-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    plan: free
+    args:
+      PORT: 4000
+  - type: web
+    name: job-platform-frontend
+    env: docker
+    dockerfilePath: frontend/Dockerfile
+    plan: free
+    args:
+      PORT: 80
